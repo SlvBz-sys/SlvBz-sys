@@ -17,6 +17,7 @@
 
 | Репозиторий | Что внутри | Стек |
 | --- | --- | --- |
+| [zabbix-corp-monitoring](https://github.com/SlvBz-sys/zabbix-corp-monitoring) | Кейс внедрения Zabbix в корпоративной сети: 20 узлов, Windows/Linux-агенты через KSC, SNMP MikroTik, дашборды, runbook, реальные цифры | Zabbix, PostgreSQL, KVM/Libvirt, SNMP |
 | [zabbix-monitoring-lab](https://github.com/SlvBz-sys/zabbix-monitoring-lab) | Zabbix 7.0 LTS + PostgreSQL в Docker Compose: пять узлов, Linux-агенты, SNMP-устройство, настройка через API, скриншоты со стенда | Zabbix, PostgreSQL, Docker Compose, Python |
 | [network-lab](https://github.com/SlvBz-sys/network-lab) | Стенд «офис с филиалом» на MikroTik CHR в GNS3: VLAN и транки, NAT, firewall, DHCP/DNS, маршрутизация, бэкап конфигов | RouterOS, GNS3, Bash |
 | [docs-templates-pdn](https://github.com/SlvBz-sys/docs-templates-pdn) | Комплект обезличенных документов по 152-ФЗ: политика, согласия, приказ, модель угроз, журналы, чек-лист проверки | 152-ФЗ, ПП № 1119, приказы ФСТЭК № 21 и ФСБ № 378 |
@@ -50,6 +51,7 @@
 
 | Проект | Что дальше |
 | --- | --- |
+| `zabbix-corp-monitoring` | уведомления (Telegram/SMTP), фильтрация сервисного шума Windows, обновление до 7.0.32 |
 | `zabbix-monitoring-lab` | уведомления в Telegram и на SMTP, дашборд с графиками, шаблон для UserGate по SNMP |
 | `network-lab` | OSPF и транзитная подсеть между R1 и R2, WireGuard до реального филиала, автотесты через RouterOS API |
 | `docs-templates-pdn` | сборка `.docx` из шаблонов и карта соответствия мерам из ПП № 211 |
