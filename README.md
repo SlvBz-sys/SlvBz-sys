@@ -18,6 +18,7 @@
 | Репозиторий | Что внутри | Стек |
 | --- | --- | --- |
 | [zabbix-corp-monitoring](https://github.com/SlvBz-sys/zabbix-corp-monitoring) | Кейс внедрения Zabbix в корпоративной сети: 20 узлов, Windows/Linux-агенты через KSC, SNMP MikroTik, дашборды, runbook, реальные цифры | Zabbix, PostgreSQL, KVM/Libvirt, SNMP |
+| [sysadmin-experience](https://github.com/SlvBz-sys/sysadmin-experience) | Практический опыт сисадмина: масштаб, зоны ответственности, 7 разборов инцидентов, автоматизация, чек-листы | Windows Server, AD, KVM/Libvirt, MikroTik, Zabbix |
 | [zabbix-monitoring-lab](https://github.com/SlvBz-sys/zabbix-monitoring-lab) | Zabbix 7.0 LTS + PostgreSQL в Docker Compose: пять узлов, Linux-агенты, SNMP-устройство, настройка через API, скриншоты со стенда | Zabbix, PostgreSQL, Docker Compose, Python |
 | [network-lab](https://github.com/SlvBz-sys/network-lab) | Стенд «офис с филиалом» на MikroTik CHR в GNS3: VLAN и транки, NAT, firewall, DHCP/DNS, маршрутизация, бэкап конфигов | RouterOS, GNS3, Bash |
 | [docs-templates-pdn](https://github.com/SlvBz-sys/docs-templates-pdn) | Комплект обезличенных документов по 152-ФЗ: политика, согласия, приказ, модель угроз, журналы, чек-лист проверки | 152-ФЗ, ПП № 1119, приказы ФСТЭК № 21 и ФСБ № 378 |
