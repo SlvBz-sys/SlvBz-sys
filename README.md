@@ -1,4 +1,4 @@
-## Привет 
+## Привет
 
 Системный администратор: Windows/Linux-инфраструктура, сети, мониторинг
 и техническая защита информации.
@@ -13,7 +13,21 @@
 
 ---
 
-**Стек**
+## Проекты
+
+| Репозиторий | Что внутри | Стек |
+| --- | --- | --- |
+| [zabbix-monitoring-lab](https://github.com/SlvBz-sys/zabbix-monitoring-lab) | Zabbix 7.0 LTS + PostgreSQL в Docker Compose: пять узлов, Linux-агенты, SNMP-устройство, настройка через API, скриншоты со стенда | Zabbix, PostgreSQL, Docker Compose, Python |
+| [network-lab](https://github.com/SlvBz-sys/network-lab) | Стенд «офис с филиалом» на MikroTik CHR в GNS3: VLAN и транки, NAT, firewall, DHCP/DNS, маршрутизация, бэкап конфигов | RouterOS, GNS3, Bash |
+| [docs-templates-pdn](https://github.com/SlvBz-sys/docs-templates-pdn) | Комплект обезличенных документов по 152-ФЗ: политика, согласия, приказ, модель угроз, журналы, чек-лист проверки | 152-ФЗ, ПП № 1119, приказы ФСТЭК № 21 и ФСБ № 378 |
+
+Скриншот со стенда Zabbix — список узлов после запуска:
+
+[![Пять узлов в Zabbix](https://raw.githubusercontent.com/SlvBz-sys/zabbix-monitoring-lab/main/img/01-hosts.png)](https://github.com/SlvBz-sys/zabbix-monitoring-lab)
+
+---
+
+## Стек
 
 - **ОС:** Windows 7/10/11, Windows Server, Ubuntu Server, Debian, Arch Linux, Alt Linux
 - **Службы и каталоги:** Active Directory, GPO, DNS, DHCP
@@ -21,17 +35,24 @@
 - **Виртуализация:** VMware, KVM/QEMU, Libvirt, Docker
 - **Мониторинг:** Zabbix, Prometheus + Grafana
 - **Защита информации:** 152-ФЗ (ПДн), СКЗИ, ViPNet, антивирусная защита, бэкапы
-- **Автоматизация:** Bash, PowerShell
+- **Автоматизация:** Bash, PowerShell, Python
 
 ---
 
-**Сейчас в работе**
+## Как оформлены лаборатории
 
-| Проект | Что внутри | Статус |
-| --- | --- | --- |
-| `zabbix-monitoring-lab` | Zabbix 7.0 + PostgreSQL, 4 узла, агенты Windows/Linux | в работе |
-| `network-lab` | VLAN, NAT, маршрутизация на MikroTik в GNS3 | план |
-| `docs-templates-pdn` | обезличенные шаблоны регламентов по ПДн и СКЗИ | план |
+- `README` со схемой, адресным планом или составом стенда и пошаговой сборкой.
+- Конфиги и скрипты лежат в репозитории отдельными файлами, а не цитатами в тексте.
+- Раздел «Грабли» — реальные ошибки, симптом и что проверить.
+- Проверка: вывод команд, API-запросы, скриншоты со стенда — не «должно работать», а «проверено, вот результат».
+
+## Ближайшие планы
+
+| Проект | Что дальше |
+| --- | --- |
+| `zabbix-monitoring-lab` | уведомления в Telegram и на SMTP, дашборд с графиками, шаблон для UserGate по SNMP |
+| `network-lab` | OSPF и транзитная подсеть между R1 и R2, WireGuard до реального филиала, автотесты через RouterOS API |
+| `docs-templates-pdn` | сборка `.docx` из шаблонов и карта соответствия мерам из ПП № 211 |
 
 ---
 
