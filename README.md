@@ -17,17 +17,17 @@
 
 | Репозиторий | Что внутри | Стек |
 | --- | --- | --- |
-| [zabbix-corp-monitoring](https://github.com/SlvBz-sys/zabbix-corp-monitoring) | Кейс внедрения Zabbix в корпоративной сети: 20 узлов, Windows/Linux-агенты через KSC, SNMP MikroTik, дашборды, runbook, реальные цифры | Zabbix, PostgreSQL, KVM/Libvirt, SNMP |
-| [vipnet-admin](https://github.com/SlvBz-sys/vipnet-admin) | Администрирование ViPNet: около 12 координаторов, около 50 клиентов, более 20 филиалов — ЦУС/УКЦ, ключи, деловая почта, ИБП | ViPNet, СКЗИ, Windows Server, ИБ |
-| [sysadmin-experience](https://github.com/SlvBz-sys/sysadmin-experience) | Практический опыт сисадмина: масштаб, зоны ответственности, 7 разборов инцидентов, автоматизация, чек-листы | Windows Server, AD, KVM/Libvirt, MikroTik, Zabbix |
-| [linux-server-audit](https://github.com/SlvBz-sys/linux-server-audit) | Аудит девяти серверов: методика read-only, находки, приоритеты P0–P3, карточки по узлам | Linux, RAID, KSC, PostgreSQL, KVM |
-| [zabbix-monitoring-lab](https://github.com/SlvBz-sys/zabbix-monitoring-lab) | Zabbix 7.0 LTS + PostgreSQL в Docker Compose: пять узлов, Linux-агенты, SNMP-устройство, настройка через API, скриншоты со стенда | Zabbix, PostgreSQL, Docker Compose, Python |
-| [network-lab](https://github.com/SlvBz-sys/network-lab) | Стенд «офис с филиалом» на MikroTik CHR в GNS3: VLAN и транки, NAT, firewall, DHCP/DNS, маршрутизация, бэкап конфигов | RouterOS, GNS3, Bash |
+| [zabbix-corp-monitoring](https://github.com/SlvBz-sys/zabbix-corp-monitoring) | Кейс внедрения Zabbix в корпоративной сети: пара десятков узлов, Windows/Linux-агенты через KSC, SNMP MikroTik, дашборды, runbook, обезличенные показатели | Zabbix, PostgreSQL, KVM/Libvirt, SNMP |
+| [vipnet-admin](https://github.com/SlvBz-sys/vipnet-admin) | Администрирование ViPNet: около десятка координаторов, несколько десятков клиентов, более двух десятков площадок — ЦУС/УКЦ, ключи, деловая почта, маршрутизация, диагностика, ИБП | ViPNet, СКЗИ, Windows Server, ИБ |
+| [sysadmin-experience](https://github.com/SlvBz-sys/sysadmin-experience) | Практический опыт сисадмина: зоны ответственности, разборы инцидентов, автоматизация, runbook'и, чек-листы, обезличенные проекты | Windows Server, AD, KVM/Libvirt, MikroTik, Zabbix |
+| [linux-server-audit](https://github.com/SlvBz-sys/linux-server-audit) | Аудит серверов: методика read-only, обобщённые наблюдения, приоритеты исправлений, обезличенные карточки узлов | Linux, RAID, KSC, PostgreSQL, KVM |
+| [zabbix-monitoring-lab](https://github.com/SlvBz-sys/zabbix-monitoring-lab) | Zabbix 7.0 LTS + PostgreSQL в Docker Compose: несколько узлов, Linux-агенты, SNMP-устройство, настройка через API, установка без Docker | Zabbix, PostgreSQL, Docker Compose, Python |
+| [network-lab](https://github.com/SlvBz-sys/network-lab) | Стенд «офис с филиалом» на MikroTik CHR в GNS3: VLAN и транки, NAT, firewall, DHCP/DNS, маршрутизация, бэкап конфигов, лабораторные сценарии | RouterOS, GNS3, Bash |
 | [docs-templates-pdn](https://github.com/SlvBz-sys/docs-templates-pdn) | Комплект обезличенных документов по 152-ФЗ: политика, согласия, приказ, модель угроз, журналы, чек-лист проверки | 152-ФЗ, ПП № 1119, приказы ФСТЭК № 21 и ФСБ № 378 |
 
 Скриншот со стенда Zabbix — список узлов после запуска:
 
-[![Пять узлов в Zabbix](https://raw.githubusercontent.com/SlvBz-sys/zabbix-monitoring-lab/main/img/01-hosts.png)](https://github.com/SlvBz-sys/zabbix-monitoring-lab)
+[![Узлы стенда в Zabbix](https://raw.githubusercontent.com/SlvBz-sys/zabbix-monitoring-lab/main/img/01-hosts.png)](https://github.com/SlvBz-sys/zabbix-monitoring-lab)
 
 ---
 
