@@ -24,6 +24,7 @@
 | [windows-server-audit](https://github.com/SlvBz-sys/windows-server-audit) | Read-only аудит Windows-хостов: сборщики для базовой системы, AD/DC, Exchange, WSUS и ViPNet + Python-генератор отчётов и синтетический пример | PowerShell, Python, Windows Server, AD, Exchange, WSUS, ViPNet |
 | [zabbix-monitoring-lab](https://github.com/SlvBz-sys/zabbix-monitoring-lab) | Zabbix 7.0 LTS + PostgreSQL в Docker Compose: несколько узлов, Linux-агенты, SNMP-устройство, настройка через API, установка без Docker | Zabbix, PostgreSQL, Docker Compose, Python |
 | [network-lab](https://github.com/SlvBz-sys/network-lab) | Стенд «офис с филиалом» на MikroTik CHR в GNS3: VLAN и транки, NAT, firewall, DHCP/DNS, маршрутизация, бэкап конфигов, лабораторные сценарии | RouterOS, GNS3, Bash |
+| [sysadmin-cheatsheets](https://github.com/SlvBz-sys/sysadmin-cheatsheets) | Рабочие шпаргалки: Linux и Ubuntu, SSH, VLAN, MikroTik, UserGate, PostgreSQL, резервное копирование, Zabbix, Active Directory, ViPNet | Linux, RouterOS, UserGate, PostgreSQL, Zabbix, AD, ViPNet |
 | [docs-templates-pdn](https://github.com/SlvBz-sys/docs-templates-pdn) | Комплект обезличенных документов по 152-ФЗ: политика, согласия, приказ, модель угроз, журналы, чек-лист проверки | 152-ФЗ, ПП № 1119, приказы ФСТЭК № 21 и ФСБ № 378 |
 
 Скриншот со стенда Zabbix — список узлов после запуска:
