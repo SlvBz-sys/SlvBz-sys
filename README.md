@@ -8,8 +8,8 @@
 информации: документы и процедуры по 152-ФЗ, СКЗИ, антивирусная защита,
 резервное копирование.
 
-Здесь выкладываю лабораторки и runbook'и: воспроизводимые стенды с шагами,
-конфигами и разбором грабель, на которые наступил.
+Здесь выкладываю лабораторки, runbook'и и инструменты автоматизации: воспроизводимые
+стенды с шагами, конфигами и разбором грабель, на которые наступил.
 
 ---
 
@@ -17,6 +17,7 @@
 
 | Репозиторий | Что внутри | Стек |
 | --- | --- | --- |
+| [radar](https://github.com/SlvBz-sys/radar) | Персональная станция наблюдения: RSS/GitHub → SQLite → Obsidian, asyncio-очередь и планировщик, модули брифингов, deep-исследований, трекинга стека и учебного трека, опциональный AI-слой и SearXNG | Python 3.14, SQLite, Docker Compose, SearXNG, LLM |
 | [zabbix-corp-monitoring](https://github.com/SlvBz-sys/zabbix-corp-monitoring) | Кейс внедрения Zabbix в корпоративной сети: пара десятков узлов, Windows/Linux-агенты через KSC, SNMP MikroTik, дашборды, runbook, обезличенные показатели | Zabbix, PostgreSQL, KVM/Libvirt, SNMP |
 | [vipnet-admin](https://github.com/SlvBz-sys/vipnet-admin) | Администрирование ViPNet: около десятка координаторов, несколько десятков клиентов, более двух десятков площадок — ЦУС/УКЦ, ключи, деловая почта, маршрутизация, диагностика, ИБП | ViPNet, СКЗИ, Windows Server, ИБ |
 | [sysadmin-experience](https://github.com/SlvBz-sys/sysadmin-experience) | Практический опыт сисадмина: зоны ответственности, разборы инцидентов, автоматизация, runbook'и, чек-листы, обезличенные проекты | Windows Server, AD, KVM/Libvirt, MikroTik, Zabbix |
